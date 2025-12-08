@@ -42,4 +42,4 @@ class AwariClient:
             return data["choices"]
         
 
-        you have remove the market_brief_engine.py, alerts_engine.py, priority_engine.py, prompt_template.py, summary_engine.py from the services folder
+       
